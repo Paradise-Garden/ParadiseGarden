@@ -1,2 +1,2 @@
-# ParadiseGarden
-Repositorio para site Paradise Garden
+# Paradise-Garden
+Site para o resort paradise garden
